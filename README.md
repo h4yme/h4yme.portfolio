@@ -1,72 +1,52 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0b0d11&height=250&section=header&text=Jaimes%20Aldrich%20Manicar&fontSize=50&fontColor=56d0c3&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Developer%20%26%20Cloud%20Enthusiast&descAlignY=61&descSize=20" width="100%" />
-</div>
+<a href="https://h4yme-portfolio.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-light.svg">
+    <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg" alt="Jaimes Aldrich Manicar, Full Stack Engineer at CTRL" width="100%">
+  </picture>
+</a>
 
-## Hey! Nice to see you 👋
-
-My name is Jaimes Aldrich Manicar. I am a Fresh BSIT Graduate and Full-Stack Software Developer from **Quezon City, Philippines** 🇵🇭.  
-[View my Portfolio Website](https://h4yme-portfolio.vercel.app/) 😎
-
-```javascript
-let _h4yme = {
-    pronouns: "He" | "Him",
-    code: ["C#", "PHP", "Java", "JavaScript", "HTML / CSS", "T-SQL"],
-    design: ["Figma", "Adobe Photoshop"],
-    askMeAbout: ["web dev", "mobile dev", "cloud architecture", "databases", "gaming"],
-    technologies: {
-        frontEnd: {
-            misc: ["Bootstrap", "CanvasJS", "Chart.js"]
-        },
-        backEnd: ["Node.js", "Express", "ASP.NET MVC"],
-        mobile: ["Android Development (Java)"],
-        databases: ["Microsoft SQL Server", "MySQL", "MariaDB"]
-    },
-    cloud_and_ops: ["Microsoft Azure", "Vercel", "Git", "GitHub"],
-    architecture: ["REST APIs", "MVC", "Modified Waterfall SDLC", "Agile"],
-    achievements: {
-        _synergy2026: "Lead Developer & Presenter - Best Research Paper Award",
-        _internship: "Software Developer Intern at Excellence Appliance Technologies"
-    },
-    challenge: "I am building cloud-hosted web platforms and native mobile apps while mastering modern architecture."
-}
-```
-
----
-
-### 📊 GitHub Metrics
-
-<div align="center">
-
-<!-- Isometric Commit Calendar -->
-<img src="https://raw.githubusercontent.com/h4yme/h4yme/main/metrics.plugin.isocalendar.svg" alt="Isometric Commit Calendar" width="100%" />
-
-<br/><br/>
-
-<!-- Achievements & Starred Topics Side-by-Side -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/metrics.plugin.achievements.svg" alt="Achievements" width="49%" />
-  <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/metrics.plugin.topics.svg" alt="Starred Topics" width="49%" />
+  <a href="https://h4yme-portfolio.vercel.app/"><b>Portfolio</b></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://linkedin.com/in/jmanicar"><b>LinkedIn</b></a>
+  &nbsp;&middot;&nbsp;
+  <a href="mailto:manicar.jaimesaldrich.trecero@gmail.com"><b>Email</b></a>
 </p>
 
-<br/>
+I build and ship production web applications end to end, from database design to deployment. I'm currently a full stack engineer at **CTRL**, working across Next.js, PostgreSQL, payments, background jobs, AI features, and AWS.
 
-<!-- Language Distribution & Basic Stats -->
+## Experience
+
+| Role | Company | When |
+| :--- | :--- | :--- |
+| **Full Stack Engineer** | CTRL | Aug 2026 – Present |
+| **Software Developer Intern** | Excellence Appliance Technologies | Sep 2025 – Apr 2026 |
+| **Capstone Research Lead Developer** | SYNERGY Conference, Quezon City University | Aug 2025 – Apr 2026 |
+
+## Selected work
+
+| Project | What it is |
+| :--- | :--- |
+| [**Sync**](https://github.com/h4yme/sync-app) | AI-powered health companion app with smart daily insights. [Visit the site ↗](https://sync-app-opal.vercel.app/) |
+| [**LiteRise**](https://github.com/h4yme/LiteRise) | Gamified adaptive reading app using Item Response Theory. Won **Best Research Paper** at SYNERGY 2026. |
+| [**LLISYNCH**](https://github.com/h4yme/LLISYNCH-Automated-School-Management-System) | Automated school management system. |
+
+## Stack
+
+| | |
+| :--- | :--- |
+| **Frontend** | `Next.js` `JavaScript` `HTML` `CSS` `Tailwind CSS` |
+| **Backend** | `REST APIs` `Node.js` `C#` `ASP.NET MVC` `PHP` `Java` |
+| **Data** | `PostgreSQL` `SQL Server` `MySQL` |
+| **Services** | `Stripe` `Clerk` `Inngest` `Sentry` `Fal AI` `MCP` |
+| **Cloud** | `AWS` `Docker` `Azure` `Vercel` |
+
+## Activity
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/metrics.classic.svg" alt="Languages and Header" width="100%" />
+  <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/metrics.plugin.isocalendar.svg" alt="Contribution calendar" width="480">
 </p>
-
-</div>
-
----
-
-### 📬 Connect With Me
-<p align="left">
-  <a href="https://h4yme-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-18181b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/jmanicar"><img src="https://img.shields.io/badge/LINKEDIN-0969da?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:manicar.jaimesaldrich.trecero@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/metrics.classic.svg" alt="GitHub stats and most used languages" width="480">
 </p>
-
-<div align="center">
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=h4yme&label=PROFILE%20VIEWS&color=56d0c3&style=flat-square" alt="Profile Views" />
-</div>
