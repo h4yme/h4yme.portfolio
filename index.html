@@ -3,15 +3,17 @@
 <head>
 <script>
 (function(){var t=localStorage.getItem('theme');if(t==='light'||(t!=='dark'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=document.documentElement;r.classList.add('ar-boot');setTimeout(function(){r.classList.remove('ar-boot');},4000);})();
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Jaimes Aldrich Manicar — Software Developer</title>
-<meta name="description" content="Portfolio of Jaimes Aldrich Trecero Manicar — IT graduate and former Software Developer Intern at Excellence Appliance Technologies, building LiteRise, Nimbly, and other real-world systems." />
+<meta name="description" content="Portfolio of Jaimes Aldrich Trecero Manicar — Full Stack Engineer at CTRL, shipping production web applications end to end, from database design to deployment." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&display=swap" rel="stylesheet">
+<link rel="modulepreload" href="js/vendor/ascii-reveal-core.js">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
@@ -79,12 +81,12 @@
       <!-- HERO -->
       <section class="hero-section">
         <div class="hero-photo">
-          <img src="images/ManicarPic.JPG" alt="Jaimes Aldrich Manicar" class="photo-main" />
-          <img src="images/Jaimes%20Hover.jpg" alt="Jaimes Aldrich Manicar" class="photo-hover" />
+          <img src="images/hero.webp" alt="Jaimes Aldrich Manicar" class="photo-main" width="520" height="778" decoding="async" fetchpriority="high" />
+          <img src="images/hero-hover.webp" alt="Jaimes Aldrich Manicar" class="photo-hover" width="520" height="506" decoding="async" loading="lazy" />
         </div>
         <div class="hero-text">
           <h1 class="hero-name">Jaimes Aldrich Manicar</h1>
-          <p class="hero-bio">Fresh IT graduate &amp; full-stack developer based in the Philippines. I engineer web platforms, native mobile apps, and cloud-hosted backends.</p>
+          <p class="hero-bio">Full stack engineer at CTRL, based in the Philippines. I build production web apps, native mobile apps, and cloud-hosted backends, from database design to deployment.</p>
           <p class="hero-bio">Focused on full-stack system architecture, database optimization, and intuitive UI design — always turning rough ideas into working software.</p>
           <div class="hero-links">
             <a href="https://github.com/h4yme" target="_blank" rel="noopener">github ↗</a>
@@ -135,7 +137,7 @@
             </div>
             <div class="deck-card-body">
               <div class="deck-icon">
-                <img src="images/syncmock.png" alt="Sync icon" />
+                <img src="images/syncmock.webp" alt="Sync icon" width="480" height="300" decoding="async" loading="lazy" />
               </div>
               <div class="deck-info">
                 <h3 class="deck-title">Sync</h3>
@@ -156,7 +158,7 @@
             </div>
             <div class="deck-card-body">
               <div class="deck-icon">
-                <img src="images/mockup (2).png" alt="LiteRise icon" />
+                <img src="images/literisemock.webp" alt="LiteRise icon" width="480" height="286" decoding="async" loading="lazy" />
               </div>
               <div class="deck-info">
                 <h3 class="deck-title">LiteRise</h3>
@@ -177,7 +179,7 @@
             </div>
             <div class="deck-card-body">
               <div class="deck-icon">
-                <img src="images/nimblymock.png" alt="Nimbly icon" />
+                <img src="images/nimblymock.webp" alt="Nimbly icon" width="480" height="300" decoding="async" loading="lazy" />
               </div>
               <div class="deck-info">
                 <h3 class="deck-title">Nimbly</h3>
@@ -198,7 +200,7 @@
             </div>
             <div class="deck-card-body">
               <div class="deck-icon">
-                <img src="images/buseasemock.png" alt="BusEase icon" />
+                <img src="images/buseasemock.webp" alt="BusEase icon" width="480" height="300" decoding="async" loading="lazy" />
               </div>
               <div class="deck-info">
                 <h3 class="deck-title">BusEase</h3>
@@ -219,7 +221,7 @@
             </div>
             <div class="deck-card-body">
               <div class="deck-icon">
-                <img src="images/vauzyemock.png" alt="Vauzye icon" />
+                <img src="images/vauzyemock.webp" alt="Vauzye icon" width="480" height="300" decoding="async" loading="lazy" />
               </div>
               <div class="deck-info">
                 <h3 class="deck-title">Vauzye</h3>
@@ -243,6 +245,11 @@
         </div>
         <div class="exp-table">
           <div class="exp-row">
+            <span class="exp-year">2026&ndash;Now</span>
+            <span class="exp-role">Full Stack Engineer</span>
+            <span class="exp-company">CTRL</span>
+          </div>
+          <div class="exp-row">
             <span class="exp-year">2025</span>
             <span class="exp-role">Software Developer Intern</span>
             <span class="exp-company">Excellence Appliance Technologies</span>
@@ -263,6 +270,10 @@
               <a href="/toolkit" class="section-link">VIEW ALL &nearr;</a>
             </div>
             <div class="exp-stack-row">
+              <span class="tag">Next.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Docker</span>
               <span class="tag">C#</span>
               <span class="tag">ASP.NET</span>
               <span class="tag">Java</span>
@@ -341,5 +352,6 @@
 </div>
 
 <script src="js/script.js"></script>
+<script type="module" src="js/page-reveal.js"></script>
 </body>
 </html>

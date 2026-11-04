@@ -3,15 +3,17 @@
 <head>
 <script>
 (function(){var t=localStorage.getItem('theme');if(t==='light'||(t!=='dark'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=document.documentElement;r.classList.add('ar-boot');setTimeout(function(){r.classList.remove('ar-boot');},4000);})();
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Experience — Jaimes Aldrich Manicar</title>
-<meta name="description" content="Work experience and education timeline of Jaimes Aldrich Manicar — Software Developer Intern at Excellence Appliance Technologies, research lead, and IT graduate." />
+<meta name="description" content="Work experience and education timeline of Jaimes Aldrich Manicar — Full Stack Engineer at CTRL, former Software Developer Intern at Excellence Appliance Technologies, research lead, and IT graduate." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="modulepreload" href="js/vendor/ascii-reveal-core.js">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
@@ -85,9 +87,47 @@
       <!-- TIMELINE CONTAINER -->
       <div class="timeline-container">
 
-        <!-- COMPANY 1: Excellence Appliance Technologies -->
+        <!-- COMPANY 1: CTRL -->
         <div class="tl-item">
-          <div class="tl-badge">EATI</div>
+          <div class="tl-badge tl-badge--logo tl-badge--dark"><img src="images/logo-ctrl.webp" alt="CTRL logo" width="184" height="184" decoding="async" /></div>
+          <div class="tl-company-header">
+            <h2 class="tl-company-name">CTRL</h2>
+            <p class="tl-company-meta">Current role</p>
+          </div>
+
+          <div class="tl-role-block">
+            <span class="tl-role-node"></span>
+            <h3 class="tl-role-title">Full Stack Engineer</h3>
+            <p class="tl-role-date">AUG 2026 &mdash; PRESENT</p>
+
+            <p class="tl-role-desc">Full stack engineer building and shipping production web applications end to end, from database design to deployment.</p>
+            <p class="tl-role-desc">Built full-stack features with Next.js and JavaScript, backed by PostgreSQL and REST APIs.</p>
+            <p class="tl-role-desc">Integrated Stripe for payments and billing, and Clerk for authentication and user management.</p>
+            <p class="tl-role-desc">Set up background jobs and event-driven workflows with Inngest.</p>
+            <p class="tl-role-desc">Added error tracking and monitoring with Sentry to catch and fix production issues faster.</p>
+            <p class="tl-role-desc">Built AI-powered features using Fal AI and Model Context Protocol (MCP) integrations.</p>
+            <p class="tl-role-desc">Deployed and maintained applications on AWS using Docker, handling system deployment and releases.</p>
+
+            <div class="tl-role-tags">
+              <span class="tl-tag">Next.js</span>
+              <span class="tl-tag">JavaScript</span>
+              <span class="tl-tag">PostgreSQL</span>
+              <span class="tl-tag">REST APIs</span>
+              <span class="tl-tag">Stripe</span>
+              <span class="tl-tag">Clerk</span>
+              <span class="tl-tag">Inngest</span>
+              <span class="tl-tag">Sentry</span>
+              <span class="tl-tag">Fal AI</span>
+              <span class="tl-tag">MCP</span>
+              <span class="tl-tag">AWS</span>
+              <span class="tl-tag">Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPANY 2: Excellence Appliance Technologies -->
+        <div class="tl-item">
+          <div class="tl-badge tl-badge--logo tl-badge--light"><img src="images/logo-exatech.webp" alt="Exatech logo" width="224" height="224" decoding="async" /></div>
           <div class="tl-company-header">
             <h2 class="tl-company-name">Excellence Appliance Technologies</h2>
             <p class="tl-company-meta">Internship &middot; 8 mos<br>Quezon City, National Capital Region, Philippines &middot; On-site</p>
@@ -113,7 +153,7 @@
           </div>
         </div>
 
-        <!-- COMPANY 2: SYNERGY Conference & QCU Research -->
+        <!-- COMPANY 3: SYNERGY Conference & QCU Research -->
         <div class="tl-item">
           <div class="tl-badge">SYRC</div>
           <div class="tl-company-header">
@@ -199,5 +239,6 @@
 </div>
 
 <script src="js/script.js"></script>
+<script type="module" src="js/page-reveal.js"></script>
 </body>
 </html>

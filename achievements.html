@@ -3,6 +3,7 @@
 <head>
 <script>
 (function(){var t=localStorage.getItem('theme');if(t==='light'||(t!=='dark'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=document.documentElement;r.classList.add('ar-boot');setTimeout(function(){r.classList.remove('ar-boot');},4000);})();
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="modulepreload" href="js/vendor/ascii-reveal-core.js">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
@@ -99,24 +101,24 @@
 
           <!-- PHOTO GALLERY -->
           <div class="ach-gallery">
-            <a href="images/award (2).jpeg" class="ach-gallery-item" data-lightbox>
-              <img src="images/award (2).jpeg" alt="SYNERGY 2026 Research Conference Award photo 1" />
+            <a href="images/award-2.webp" class="ach-gallery-item" data-lightbox>
+              <img src="images/award-2-thumb.webp" alt="SYNERGY 2026 Research Conference Award photo 1" width="720" height="414" decoding="async" loading="lazy" />
               <span class="ach-gallery-zoom">&#128065;</span>
             </a>
-            <a href="images/award (5).jpeg" class="ach-gallery-item" data-lightbox>
-              <img src="images/award (5).jpeg" alt="SYNERGY 2026 Research Conference Award photo 2" />
+            <a href="images/award-5.webp" class="ach-gallery-item" data-lightbox>
+              <img src="images/award-5-thumb.webp" alt="SYNERGY 2026 Research Conference Award photo 2" width="720" height="576" decoding="async" loading="lazy" />
               <span class="ach-gallery-zoom">&#128065;</span>
             </a>
-            <a href="images/award (3).jpeg" class="ach-gallery-item" data-lightbox>
-              <img src="images/award (3).jpeg" alt="SYNERGY 2026 Research Conference Award photo 3" />
+            <a href="images/award-3.webp" class="ach-gallery-item" data-lightbox>
+              <img src="images/award-3-thumb.webp" alt="SYNERGY 2026 Research Conference Award photo 3" width="720" height="540" decoding="async" loading="lazy" />
               <span class="ach-gallery-zoom">&#128065;</span>
             </a>
-            <a href="images/award.jpeg" class="ach-gallery-item" data-lightbox>
-              <img src="images/award.jpeg" alt="SYNERGY 2026 Research Conference Award photo 4" />
+            <a href="images/award-1.webp" class="ach-gallery-item" data-lightbox>
+              <img src="images/award-1-thumb.webp" alt="SYNERGY 2026 Research Conference Award photo 4" width="720" height="548" decoding="async" loading="lazy" />
               <span class="ach-gallery-zoom">&#128065;</span>
             </a>
-            <a href="images/award (4).jpeg" class="ach-gallery-item" data-lightbox>
-              <img src="images/award (4).jpeg" alt="SYNERGY 2026 Research Conference Award photo 5" />
+            <a href="images/award-4.webp" class="ach-gallery-item" data-lightbox>
+              <img src="images/award-4-thumb.webp" alt="SYNERGY 2026 Research Conference Award photo 5" width="720" height="486" decoding="async" loading="lazy" />
               <span class="ach-gallery-zoom">&#128065;</span>
             </a>
           </div>
@@ -132,9 +134,9 @@
         <p class="ach-subtext">Fortinet network security certifications earned alongside coursework &mdash; foundational credentials in network defense and security architecture.</p>
 
         <div class="ach-cert-grid">
-          <a href="images/NSE_1_Certification_page-0001.jpg" class="ach-cert-card" data-lightbox>
+          <a href="images/nse-1-cert.webp" class="ach-cert-card" data-lightbox>
             <div class="ach-cert-logo">
-              <img src="images/NSE 1 Logo.png" alt="Fortinet NSE 1 Logo" />
+              <img src="images/nse-1-logo.webp" alt="Fortinet NSE 1 Logo" width="160" height="178" decoding="async" loading="lazy" />
             </div>
             <div class="ach-cert-info">
               <span class="ach-cert-badge">Fortinet Credential</span>
@@ -144,9 +146,9 @@
             <span class="ach-cert-arrow">&nearr;</span>
           </a>
 
-          <a href="images/NSE_2_Certification_page-0001.jpg" class="ach-cert-card" data-lightbox>
+          <a href="images/nse-2-cert.webp" class="ach-cert-card" data-lightbox>
             <div class="ach-cert-logo">
-              <img src="images/NSE 2 Logo.png" alt="Fortinet NSE 2 Logo" />
+              <img src="images/nse-2-logo.webp" alt="Fortinet NSE 2 Logo" width="160" height="178" decoding="async" loading="lazy" />
             </div>
             <div class="ach-cert-info">
               <span class="ach-cert-badge">Fortinet Credential</span>
@@ -191,5 +193,6 @@
 </div>
 
 <script src="js/script.js"></script>
+<script type="module" src="js/page-reveal.js"></script>
 </body>
 </html>

@@ -3,6 +3,7 @@
 <head>
 <script>
 (function(){var t=localStorage.getItem('theme');if(t==='light'||(t!=='dark'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=document.documentElement;r.classList.add('ar-boot');setTimeout(function(){r.classList.remove('ar-boot');},4000);})();
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,6 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <!-- Devicons — tech stack icons -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<link rel="modulepreload" href="js/vendor/ascii-reveal-core.js">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
@@ -91,6 +93,7 @@
         <div class="stack-group">
           <h2 class="stack-cat-title">FRONTEND</h2>
           <div class="stack-chips">
+            <div class="stack-chip"><i class="devicon-nextjs-plain"></i><span>Next.js</span></div>
             <div class="stack-chip"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
             <div class="stack-chip"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
             <div class="stack-chip"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
@@ -112,6 +115,10 @@
             <div class="stack-chip"><i class="devicon-nodejs-plain colored"></i><span>Node.js</span></div>
             <div class="stack-chip"><i class="devicon-express-original"></i><span>Express.js</span></div>
             <div class="stack-chip"><i class="devicon-fastapi-plain colored"></i><span>REST APIs</span></div>
+            <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #60a5fa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Stripe</span></div>
+            <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #60a5fa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Clerk</span></div>
+            <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #60a5fa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Inngest</span></div>
+            <div class="stack-chip"><i class="devicon-sentry-plain"></i><span>Sentry</span></div>
           </div>
         </div>
 
@@ -132,7 +139,10 @@
           <div class="stack-chips">
             <div class="stack-chip"><i class="devicon-microsoftsqlserver-plain colored"></i><span>Microsoft SQL Server</span></div>
             <div class="stack-chip"><i class="devicon-azuresqldatabase-plain colored"></i><span>T-SQL / Stored Procedures</span></div>
+            <div class="stack-chip"><i class="devicon-postgresql-plain colored"></i><span>PostgreSQL</span></div>
             <div class="stack-chip"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+            <div class="stack-chip"><i class="devicon-amazonwebservices-plain-wordmark colored"></i><span>AWS</span></div>
+            <div class="stack-chip"><i class="devicon-docker-plain colored"></i><span>Docker</span></div>
             <div class="stack-chip"><i class="devicon-azure-plain colored"></i><span>Microsoft Azure</span></div>
             <div class="stack-chip"><i class="devicon-firebase-plain colored"></i><span>Firebase</span></div>
             <div class="stack-chip"><i class="devicon-vercel-original"></i><span>Vercel</span></div>
@@ -143,6 +153,8 @@
         <div class="stack-group">
           <h2 class="stack-cat-title">AI &amp; MACHINE LEARNING</h2>
           <div class="stack-chips">
+            <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #60a5fa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Fal AI</span></div>
+            <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #60a5fa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Model Context Protocol (MCP)</span></div>
             <div class="stack-chip"><i class="devicon-python-plain colored"></i><span>Python</span></div>
             <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #60a5fa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Gemini</span></div>
             <div class="stack-chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: #a78bfa;"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="16" y1="16" x2="16.01" y2="16"></line></svg><span>Antigravity</span></div>
@@ -179,5 +191,6 @@
 </div>
 
 <script src="js/script.js"></script>
+<script type="module" src="js/page-reveal.js"></script>
 </body>
 </html>

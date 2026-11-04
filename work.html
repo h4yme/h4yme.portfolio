@@ -3,6 +3,7 @@
 <head>
 <script>
 (function(){var t=localStorage.getItem('theme');if(t==='light'||(t!=='dark'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)){document.documentElement.setAttribute('data-theme','light');}})();
+(function(){if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var r=document.documentElement;r.classList.add('ar-boot');setTimeout(function(){r.classList.remove('ar-boot');},4000);})();
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="modulepreload" href="js/vendor/ascii-reveal-core.js">
 <link rel="stylesheet" href="css/style.css">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
@@ -90,7 +92,7 @@
           <div class="feat-card-inner">
             <div class="feat-left">
               <div class="feat-icon">
-                <img src="images/syncmock.png" alt="Sync" />
+                <img src="images/syncmock.webp" alt="Sync" width="480" height="300" decoding="async" loading="lazy" />
               </div>
             </div>
             <div class="feat-right">
@@ -123,7 +125,7 @@
           <div class="feat-card-inner">
             <div class="feat-left">
               <div class="feat-icon">
-                <img src="images/mockup (2).png" alt="LiteRise" />
+                <img src="images/literisemock.webp" alt="LiteRise" width="480" height="286" decoding="async" loading="lazy" />
               </div>
             </div>
             <div class="feat-right">
@@ -148,7 +150,7 @@
           <div class="feat-card-inner">
             <div class="feat-left">
               <div class="feat-icon">
-                <img src="images/nimblymock.png" alt="Nimbly" />
+                <img src="images/nimblymock.webp" alt="Nimbly" width="480" height="300" decoding="async" loading="lazy" />
               </div>
             </div>
             <div class="feat-right">
@@ -178,7 +180,7 @@
 
           <a href="#" class="project-list-row">
             <div class="plr-thumb">
-              <img src="images/buseasemock.png" alt="BusEase" />
+              <img src="images/buseasemock.webp" alt="BusEase" width="480" height="300" decoding="async" loading="lazy" />
             </div>
             <div class="plr-left">
               <span class="plr-name">BusEase</span>
@@ -192,7 +194,7 @@
 
           <a href="#" class="project-list-row">
             <div class="plr-thumb">
-              <img src="images/vauzyemock.png" alt="Vauzye" />
+              <img src="images/vauzyemock.webp" alt="Vauzye" width="480" height="300" decoding="async" loading="lazy" />
             </div>
             <div class="plr-left">
               <span class="plr-name">Vauzye</span>
@@ -206,7 +208,7 @@
 
           <a href="#" class="project-list-row">
             <div class="plr-thumb">
-              <img src="images/llismock.png" alt="LLIS School Website" />
+              <img src="images/llismock.webp" alt="LLIS School Website" width="480" height="300" decoding="async" loading="lazy" />
             </div>
             <div class="plr-left">
               <span class="plr-name">LLIS School Website</span>
@@ -227,5 +229,6 @@
 </div>
 
 <script src="js/script.js"></script>
+<script type="module" src="js/page-reveal.js"></script>
 </body>
 </html>

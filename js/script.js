@@ -41,60 +41,6 @@
     });
   }
 
-  /* Animated stat counters */
-  var counters = document.querySelectorAll(".mono-num[data-count]");
-  var countersDone = false;
-  function runCounters() {
-    if (countersDone) return;
-    countersDone = true;
-    counters.forEach(function (el) {
-      var end = parseInt(el.getAttribute("data-count"), 10);
-      var start = 0;
-      var duration = 900;
-      var startTime = null;
-      function step(ts) {
-        if (!startTime) startTime = ts;
-        var progress = Math.min((ts - startTime) / duration, 1);
-        el.textContent = Math.floor(start + (end - start) * progress);
-        if (progress < 1) requestAnimationFrame(step);
-        else el.textContent = end;
-      }
-      requestAnimationFrame(step);
-    });
-  }
-
-  /* Scroll reveal */
-  var revealSelector = ".reveal, [data-reveal], .home-section, .feat-card, .project-list-row, .tl-item, .stack-group, .ach-hero-card, .ach-cert-card, .reco-card-page, .reco-card";
-  var revealEls = document.querySelectorAll(revealSelector);
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            if (entry.target.classList.contains("status-strip")) runCounters();
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: "0px 0px -20px 0px" }
-    );
-    revealEls.forEach(function (el) { io.observe(el); });
-  } else {
-    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
-    runCounters();
-  }
-
-  /* Immediately unveil top visible elements on load */
-  setTimeout(function() {
-    revealEls.forEach(function (el) {
-      var rect = el.getBoundingClientRect();
-      if (rect.top < window.innerHeight) {
-        el.classList.add("is-visible");
-      }
-    });
-  }, 50);
-
   /* Project filters */
   var filterBtns = document.querySelectorAll(".filters button");
   var cards = document.querySelectorAll(".project-card");

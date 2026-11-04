@@ -3,9 +3,6 @@
    Design System: bryl-minimal (bryllim.com reference)
    ========================================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel&family=Silkscreen&family=VT323&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400..500&display=swap');
-
 /* ---------- Tokens ---------- */
 :root {
   --bg:         #0c0c0f;
@@ -20,7 +17,7 @@
 
   --font-ui:    "Geist", system-ui, sans-serif;
   --font-mono:  "Geist Mono", ui-monospace, monospace;
-  --font-pixel: "Geist Pixel", "Silkscreen", "VT323", "Geist Mono", monospace;
+  --font-pixel: "Geist Pixel", "Geist Mono", monospace;
   --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", Times, serif;
 
   --r-xl:  16px;
@@ -551,7 +548,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   scrollbar-width: none;
 }
 .github-graph-wrapper::-webkit-scrollbar { display: none; }
-#github-matrix { width: 100%; min-width: 520px; }
+#github-matrix { width: 100%; min-width: 520px; aspect-ratio: 52 / 7; }
 #github-matrix svg { display: block; width: 100%; height: auto; }
 .github-footer {
   font-family: var(--font-mono);
@@ -872,48 +869,31 @@ input:focus, textarea:focus { outline: none; border-color: var(--gray-400); box-
 }
 
 /* =========================================================
-   SCROLL REVEAL & PAGE ANIMATIONS
+   ASCII PAGE REVEAL
    ========================================================= */
+.ar-boot .content-column { visibility: hidden; }
 
-.reveal,
-[data-reveal],
-.home-section,
-.feat-card,
-.project-list-row,
-.tl-item,
-.stack-group,
-.ach-hero-card,
-.ach-cert-card,
-.reco-card {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
-  will-change: opacity, transform;
+.content-column {
+  --ascii-font: "Geist Mono", ui-monospace, monospace;
+  --ascii-accent: var(--ink);
+  --ascii-skeleton: var(--gray-400);
 }
 
-.reveal.is-visible,
-[data-reveal].is-visible,
-.home-section.is-visible,
-.feat-card.is-visible,
-.project-list-row.is-visible,
-.tl-item.is-visible,
-.stack-group.is-visible,
-.ach-hero-card.is-visible,
-.ach-cert-card.is-visible,
-.reco-card.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+.ar-skeleton-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  font-size: 11px;
 }
 
-.main-content {
-  animation: pageFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+.ar-skeleton-item {
+  position: absolute;
+  overflow: hidden;
 }
 
-@keyframes pageFade {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
+.ar-skeleton-item .ars-line { height: 100%; line-height: 1; }
+.ar-skeleton-layer .ars-terminal { --ars-base: .42; }
 
 /* =========================================================
    RESPONSIVE
@@ -1227,6 +1207,11 @@ input:focus, textarea:focus { outline: none; border-color: var(--gray-400); box-
   box-shadow: 0 0 0 4px var(--bg); /* Mask timeline line behind badge */
   z-index: 2;
 }
+
+.tl-badge--logo { padding: 0; overflow: hidden; }
+.tl-badge--logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.tl-badge--dark img { background: #000; }
+.tl-badge--light img { background: #fff; padding: 2px; }
 
 .tl-company-header {
   margin-bottom: 1.25rem;
