@@ -1210,7 +1210,6 @@ input:focus, textarea:focus { outline: none; border-color: var(--gray-400); box-
 
 .tl-badge--logo { padding: 0; overflow: hidden; }
 .tl-badge--logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.tl-badge--dark img { background: #000; }
 .tl-badge--light img { background: #fff; padding: 2px; }
 
 .tl-company-header {

@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-light.svg">
-    <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg" alt="Jaimes Aldrich Manicar, Full Stack Engineer at CTRL" width="100%">
+    <img src="https://raw.githubusercontent.com/h4yme/h4yme/main/assets/banner-dark.svg" alt="Jaimes Aldrich Manicar, Full Stack Engineer at Catsuki" width="100%">
   </picture>
 </a>
 
@@ -14,13 +14,13 @@
   <a href="mailto:manicar.jaimesaldrich.trecero@gmail.com"><b>Email</b></a>
 </p>
 
-I build and ship production web applications end to end, from database design to deployment. I'm currently a full stack engineer at **CTRL**, working across Next.js, PostgreSQL, payments, background jobs, AI features, and AWS.
+I build and ship production web applications end to end, from database design to deployment. I'm currently a full stack engineer at **Catsuki**, working across Next.js, PostgreSQL, payments, background jobs, AI features, and AWS.
 
 ## Experience
 
 | Role | Company | When |
 | :--- | :--- | :--- |
-| **Full Stack Engineer** | CTRL | Aug 2026 – Present |
+| **Full Stack Engineer** | Catsuki | Aug 2026 – Present |
 | **Software Developer Intern** | Excellence Appliance Technologies | Sep 2025 – Apr 2026 |
 | **Capstone Research Lead Developer** | SYNERGY Conference, Quezon City University | Aug 2025 – Apr 2026 |
 
