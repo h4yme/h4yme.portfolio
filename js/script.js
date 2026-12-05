@@ -246,14 +246,36 @@
       }
       
       totalEl.textContent = (data.total || 0).toLocaleString() + ' CONTRIBUTIONS IN THE LAST YEAR';
-      
+      drawGitHubMatrix(matrixEl, pastYearDays);
+      var lastWeeks = matrixWeeks(matrixEl);
+      window.addEventListener('resize', function () {
+        var weeks = matrixWeeks(matrixEl);
+        if (weeks === lastWeeks) return;
+        lastWeeks = weeks;
+        drawGitHubMatrix(matrixEl, pastYearDays);
+      });
+    } catch (error) {
+      console.error("GitHub Graph error:", error);
+      matrixEl.innerHTML = '<span style="font-family: var(--mono); font-size: 11px; color: var(--text-dim);">Unable to load contributions</span>';
+    }
+  }
+
+  /* Weeks that fit at a readable dot size; narrow screens show the most recent ones */
+  function matrixWeeks(el) {
+    var width = el.clientWidth || 520;
+    return Math.max(16, Math.min(52, Math.floor(width / 12)));
+  }
+
+  function drawGitHubMatrix(matrixEl, allDays) {
+      var weeks = matrixWeeks(matrixEl);
+      var pastYearDays = allDays.slice(-weeks * 7);
       var cellSize = 18;
-      var svgWidth = 52 * cellSize;
+      var svgWidth = weeks * cellSize;
       var svgHeight = 7 * cellSize;
       
       var svg = '<svg width="100%" viewBox="0 0 ' + svgWidth + ' ' + svgHeight + '" fill="var(--ink)" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto; overflow: visible; display: block;">';
       
-      for (var col = 0; col < 52; col++) {
+      for (var col = 0; col < weeks; col++) {
         for (var row = 0; row < 7; row++) {
           var index = col * 7 + row;
           var day = pastYearDays[index];
@@ -283,12 +305,8 @@
         }
       }
       svg += '</svg>';
+      matrixEl.style.aspectRatio = weeks + ' / 7';
       matrixEl.innerHTML = svg;
-      
-    } catch (error) {
-      console.error("GitHub Graph error:", error);
-      matrixEl.innerHTML = '<span style="font-family: var(--mono); font-size: 11px; color: var(--text-dim);">Unable to load contributions</span>';
-    }
   }
   
   renderGitHubMatrix();

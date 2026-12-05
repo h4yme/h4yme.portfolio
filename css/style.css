@@ -548,7 +548,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   scrollbar-width: none;
 }
 .github-graph-wrapper::-webkit-scrollbar { display: none; }
-#github-matrix { box-sizing: content-box; width: 100%; min-width: 520px; aspect-ratio: 52 / 7; }
+#github-matrix { box-sizing: content-box; width: 100%; aspect-ratio: 52 / 7; }
 #github-matrix svg { display: block; width: 100%; height: auto; }
 .github-footer {
   font-family: var(--font-mono);
